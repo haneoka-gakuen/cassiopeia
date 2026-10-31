@@ -22,7 +22,6 @@ repository directly:
 ```sh
 git clone https://github.com/haneoka-gakuen/cassiopeia.git
 cd cassiopeia
-git checkout 754dbc7c5dbf5209005ea02205a6839305e624da
 corepack enable
 corepack prepare pnpm@11.14.0 --activate
 pnpm install --frozen-lockfile
